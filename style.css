@@ -1,0 +1,234 @@
+* {
+            padding: 0;
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            width: 100%;
+            min-height: 100vh;
+            font-family: 'Play';
+            box-sizing: border-box;
+            background-color: cornflowerblue;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .head-custom {
+            top: 2.5%;
+            left: 10%;
+            right: 10%;
+            width: 80%;
+            height: 90px;
+            display: flex;
+            position: absolute;
+            align-items: center;
+            border-radius: 20px;
+            flex-direction: row;
+            justify-content: center;
+            background-color: #3b7995;
+            z-index: 100;
+        }
+
+        .nav-items {
+            gap: 20px;
+            display: flex;
+            align-items: center;
+            flex-direction: row;
+            list-style-type: none;
+        }
+
+        .title-site {
+            color: burlywood;
+        }
+
+        .item {
+            display: flex;
+            align-items: center;
+        }
+
+        .bth-link {
+            font-size: 1.2rem;
+            color: aliceblue;
+            text-decoration: none;
+            transition: 0.3s ease-in-out;
+        }
+
+        .conteiner {
+            width: 80%;
+            flex: 1;
+            position: relative;
+            background-color: darkslategray;
+            margin: 150px auto 0;
+            border-radius: 20px;
+            padding: 20px 0;
+        }
+
+        .bth-link:hover {
+            color: rgb(95, 188, 157);
+        }
+
+        .conteiner-shop {
+            width: 100%;
+            display: flex;
+            object-fit: cover;
+            position: relative;
+            border-radius: 20px;
+            align-items: center;
+            justify-content: center;
+            background-image: url(https://i.pinimg.com/originals/2a/2b/22/2a2b2242956fd21d97817b336e6f5252.jpg);
+            filter: drop-shadow(5px 10px 20px #151c33);
+            padding: 40px 0;
+        }
+
+        .conteiner-shop1 {
+            width: 100%;
+            display: flex;
+            object-fit: cover;
+            position: relative;
+            border-radius: 20px;
+            align-items: center;
+            justify-content: center;
+            background-image: url(https://wallpapers.com/images/hd/white-texture-background-v5r1sv0y55d4nz5i.jpg);
+            filter: drop-shadow(5px 10px 20px #151c33);
+            padding: 40px 0;
+        }
+
+        .list-shop {
+            gap: 40px;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .contant-shop {
+            width: 700px;
+            height: 150px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            background-color: darkslategray;
+        }
+
+        .contant2-shop {
+            width: 900px;
+            height: 550px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            background-color: #c7ce95;
+        }
+
+        .contant6-shop {
+            width: 280px;
+            height: 380px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            background-color: blanchedalmond;
+        }
+
+        .shop-img {
+            width: 130px;
+            height: 130px;
+            object-position: left;
+            float: left;
+            margin-right: 10px;
+            position: relative;
+            border-radius: 10%;
+        }
+
+        .shop-img6 {
+            width: 220px;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 20px;
+            position: relative;
+        }
+
+        .shop-title {
+            color: darkslategrey;
+            font-size: 2rem;
+            font-weight: 600;
+            text-align: right;
+        }
+
+        .shop-title6 {
+            color: darkslategray;
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .shop-desc2 {
+            color: darkslategrey;
+            padding: 10px 30px;
+            font-size: 1rem;
+            text-align: justify;
+
+        }
+
+        .shop-desc {
+            color: black;
+            padding: 5px 10px;
+            font-size: 1.2rem;
+            text-align: justify;
+
+        }
+
+        .shop-desc1 {
+            color: beige;
+            padding: 5px 10px;
+            font-size: 0.9rem;
+            text-align: left;
+        }
+
+        .site-footer {
+            background-color: #2a2a2a;
+            color: #f0f0f0;
+            padding: 2rem 1rem;
+            text-align: center;
+            margin-top: auto;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-logo h3 {
+            margin: 0;
+            color: #fff;
+            font-size: 1.5rem;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .footer-social a {
+            color: #b0b0b0;
+            transition: color 0.3s ease;
+            padding: 0.5rem;
+        }
+
+        .footer-social a:hover {
+            color: #fff;
+        }
+
+        .footer-copyright {
+            border-top: 1px solid #444;
+            padding-top: 1rem;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
